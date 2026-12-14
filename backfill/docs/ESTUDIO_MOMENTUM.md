@@ -10,7 +10,7 @@ uso: documentar y entender el fenomeno de momentum, para generar nuevas hipotesi
 
 # ESTUDIO — La señal de momentum en Polymarket BTC 15min
 
-> **Estatus:** candidato a edge, NO confirmado. El holdout BTC ya fue usado (~26 hipótesis), así que el número puede tener suerte. Pendiente de réplica independiente (ETH/SOL/live) — ver [REPORTE_PARA_EXP1_validar_momentum.md](../REPORTE_PARA_EXP1_validar_momentum.md).
+> **Estatus:** candidato a edge, NO confirmado. El holdout BTC ya fue usado (~26 hipótesis), así que el número puede tener suerte. Pendiente de réplica independiente (ETH/SOL/live) — ver [reporte histórico de validación](../../handoffs/2026-06-03_report_to_exp1_validate_momentum.md).
 
 ## 1. La estrategia (especificación exacta, umbral fijado)
 

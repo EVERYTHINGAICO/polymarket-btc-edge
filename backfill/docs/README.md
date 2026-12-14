@@ -48,9 +48,9 @@ Repo de investigación cuantitativa. Cada documento lleva **frontmatter** (`rol`
 | [COMPARACION_EXP1_EXP2.md](COMPARACION_EXP1_EXP2.md) | EXP2-9 | **veredicto RETRACTADO** | El EDGE_VALIDATED era lookahead bias; NO hay edge predictivo (~48%). Ver retractación arriba del doc. |
 | [METRICAS_RENDIMIENTO.md](METRICAS_RENDIMIENTO.md) | post-EXP2-9 | invalidado | Métricas del falso edge concurrente; ROI +13% era lookahead y NO es rendimiento real |
 | [AUDITORIA_DATOS_vs_PLAN.md](AUDITORIA_DATOS_vs_PLAN.md) | EXP2-4/8 | vivo | Control de calidad: fidelidad a Exp1, cobertura, plan del veredicto |
-| [../HANDOFF_EXP2_2026-06-02.md](../HANDOFF_EXP2_2026-06-02.md) | 2026-06-02 | **cierre/retractación** | **EDGE_VALIDATED retractado por lookahead; NO hay edge predictivo; no procede Exp3 trading** |
-| [../HANDOFF_EXP2_2026-06-01.md](../HANDOFF_EXP2_2026-06-01.md) | 2026-06-01 | archivado | Decisión datos-primero, 6 palancas |
-| [../HANDOFF_EXP2_2026-05-31.md](../HANDOFF_EXP2_2026-05-31.md) | 2026-05-31 | archivado | Por qué existe Exp2 |
+| [Handoff 2026-06-02](../../handoffs/2026-06-02_backfill_complete.md) | 2026-06-02 | **cierre/retractación** | **EDGE_VALIDATED retractado por lookahead; NO hay edge predictivo; no procede Exp3 trading** |
+| [Handoff 2026-06-01](../../handoffs/2026-06-01_backfill_reframing.md) | 2026-06-01 | archivado | Decisión datos-primero, 6 palancas |
+| [Handoff 2026-05-31](../../handoffs/2026-05-31_backfill_kickoff.md) | 2026-05-31 | archivado | Por qué existe Exp2 |
 
 ### 🔭 Trabajo futuro — parqueado
 | Doc | Fase | Estado | Uso |
@@ -65,4 +65,4 @@ Repo de investigación cuantitativa. Cada documento lleva **frontmatter** (`rol`
 - **Provenance:** revisions de fuentes fijadas; tabla `backfill_provenance`.
 - **Pre-registro antes de mirar:** parámetros congelados en v2.0.0 antes de correr gates.
 - **Versionado:** cambiar un doc de pre-registro requiere bump de `version` + nota.
-- Estructura física del repo (carpetas `data/`, `scripts/`, `src/`, `tests/`): ver [../CLAUDE.md](../CLAUDE.md).
+- Estructura física del repo (carpetas `data/`, `scripts/`, `src/`, `tests/`): ver [README de backfill](../README.md).
