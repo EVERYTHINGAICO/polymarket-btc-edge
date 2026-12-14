@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this repository and the exact commit or release used; see CAPABILITY_EVIDENCE.md for contribution boundaries."
+title: "Bitcoin Options Order Flow and Prediction-Market Outcomes"
+type: software
+authors:
+  - family-names: "Palacios Zamora"
+    given-names: "Pedro Antonio"
+    affiliation: "Everything AI Co"
+  - name: "Everything AI Co"
+repository-code: "https://github.com/EVERYTHINGAICO/polymarket-btc-edge"
+url: "https://github.com/EVERYTHINGAICO/polymarket-btc-edge"
+abstract: "Causal feature construction, preregistration, statistical testing and correction of lookahead bias. The published record does not establish a robust executable trading edge. Live-study completion is not established; null, inconclusive and retracted findings remain part of the evidence."
+license: MIT

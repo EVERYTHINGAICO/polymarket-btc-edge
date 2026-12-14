@@ -1,5 +1,13 @@
 # polymarket-btc-edge
 
+## Author and technical evidence
+
+Pedro Palacios is the professional name of Pedro Antonio Palacios Zamora, who signs research as Pedro A. Palacios Z. He is a co-founder of [Everything AI Co (EverythingAI)](https://www.everythingaico.com/).
+
+This repository is part of his research and engineering portfolio at EverythingAI. Third-party contributions retain the attribution recorded in the project.
+
+[Capability and evidence record](CAPABILITY_EVIDENCE.md) · [Professional profile](https://mx.linkedin.com/in/pedroantoniopalacioszamora) · [Company inquiries](https://www.everythingaico.com/contact)
+
 > Pre-registered statistical investigation of Bitcoin options order flow
 > (Deribit Net Buying Pressure / D signal) as a predictor for Polymarket BTC
 > Up/Down 15-minute binary outcomes. Reproducible (SHA256 bit-exact),
