@@ -39,7 +39,7 @@ The most valuable single document here is `2026-06-02_report_to_exp1_D_calculati
    The fastest way to lose trust is to delete the inconvenient finding. These handoffs preserve it instead.
 
 5. **Multiple comparisons consume the hold-out.**
-   ~26 hypotheses tested against the backfill hold-out. A finding with p<0.05 there is roughly 73% likely to be one of the noise hits. Bonferroni × 26 corrects it; only the live experiment can confirm.
+   ~26 hypotheses were tested against the backfill hold-out. Under independent tests with all null hypotheses true, the probability of at least one false positive at alpha=0.05 is 1-(1-0.05)^26, approximately 73.6%. This is not the probability that an individual finding is false. Bonferroni uses a per-test threshold of 0.05/26 to control family-wise error without requiring independence; independent live validation remains necessary.
 
 6. **Cost of operation rapidly closes apparent edge.**
    The clearest finding of the project: even when raw accuracy looks promising, the Polymarket contract price adjusts within ~60s, eating most of the spread between the prediction and the realized payoff.
